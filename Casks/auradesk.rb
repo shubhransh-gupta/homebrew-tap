@@ -1,6 +1,6 @@
 cask "auradesk" do
   version "1.2.0"
-  sha256 "47811650e9c39ea68234517211c24c394dcf265724b2955127695120280db202"
+  sha256 "6d08a7bfe9a26ecffaa4ab761e87aae7fc451e79cdac27e250ee6d57f3832287"
 
   url "https://github.com/shubhransh-gupta/AuraDesk/releases/download/v#{version}/AuraDesk-macOS.zip"
   name "AuraDesk Pro"

@@ -45,3 +45,4 @@ brew uninstall --cask auradesk
 |---|---|
 | [`auradesk`](Casks/auradesk.rb) | 4K live motion desktop, screen saver & lock screen engine for macOS (< 0.2% CPU) |
 | [`mirrorlock`](Casks/mirrorlock.rb) | Lock keyboard & mouse behind a live desktop mirror for AI botsitting |
+| [`shubhransh-proxy`](Casks/shubhransh-proxy.rb) | Native macOS HTTP(S) debugging proxy & Charles/Proxyman alternative |

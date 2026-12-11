@@ -1,6 +1,6 @@
 cask "shubhransh-proxy" do
-  version "3.0.1"
-  sha256 "2b11dc4caddff32c20444ce500e9fd0cb334b66dcdc46b60343d19a509d04124"
+  version "3.0.2"
+  sha256 "d5f9068b5ad1d9d2436b7ba739e3f5da8132a8adb30d47050bfe0d78ab045b86"
 
   url "https://github.com/shubhransh-gupta/ShubhranshProxy/releases/download/v#{version}/ShubhranshProxy-#{version}.dmg"
   name "ShubhranshProxy"

@@ -5,7 +5,7 @@ cask "shubhransh-proxy" do
   url "https://github.com/shubhransh-gupta/ShubhranshProxy/releases/download/v#{version}/ShubhranshProxy-#{version}.dmg"
   name "ShubhranshProxy"
   desc "Native macOS HTTP(S) debugging proxy & Charles/Proxyman alternative"
-  homepage "https://shubhransh-gupta.github.io/ShubhranshProxy/"
+  homepage "https://shubhransh-proxy.vercel.app/"
 
   livecheck do
     url :url

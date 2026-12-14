@@ -72,7 +72,7 @@ brew uninstall pr-forge
 
 | Cask | Version | Description |
 |---|---|---|
-| [`shubhransh-proxy`](Casks/shubhransh-proxy.rb) | `3.10.0` | Native macOS HTTP(S) debugging proxy & Charles/Proxyman alternative ([website](https://shubhransh-proxy.vercel.app) · [repo](https://github.com/shubhransh-gupta/ShubhranshProxy)) |
+| [`shubhransh-proxy`](Casks/shubhransh-proxy.rb) | `3.11.0` | Native macOS HTTP(S) debugging proxy & Charles/Proxyman alternative ([website](https://shubhransh-proxy.vercel.app) · [repo](https://github.com/shubhransh-gupta/ShubhranshProxy)) |
 | [`auradesk`](Casks/auradesk.rb) | — | 4K live motion desktop, screen saver & lock screen engine for macOS (< 0.2% CPU) |
 | [`mirrorlock`](Casks/mirrorlock.rb) | — | Lock keyboard & mouse behind a live desktop mirror for AI botsitting |
 
